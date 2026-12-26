@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /assets/qrcodes/
+Sitemap: https://bullshitbuster.eu/sitemap.xml
